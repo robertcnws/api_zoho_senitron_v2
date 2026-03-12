@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/zoho-items",
+      "schedule": "*/5 * * * 1-6"
+    },
+    {
+      "path": "/api/cron/zoho-items",
+      "schedule": "0 */2 * * 0"
+    }
+  ]
+}
